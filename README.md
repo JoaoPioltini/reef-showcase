@@ -1,3 +1,4 @@
+<img width="1288" height="837" alt="Captura de Tela 2026-12-07 às 14 42 35" src="https://github.com/user-attachments/assets/42c8f9bc-7265-4e36-830e-4778f38b8555" />
 
 <div align="center">
 
@@ -22,7 +23,9 @@
   [Engineering](#engineering) •
   [Team](#team)
 
-<img width="100%" alt="Reef Overview" src="https://github.com/user-attachments/assets/47038a06-5b61-492a-889e-e1f5279fb0de" />
+ <img width="100%" alt="Reef Overview" src="https://github.com/user-attachments/assets/cadd33be-3f77-4b21-bafb-  7b6c3b7f21ca" />
+
+
 
 </div>
 
