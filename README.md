@@ -174,29 +174,55 @@ strategy alongside technical implementation.
 
 [Explore the product strategy](docs/PRODUCT.md)
 
+
 ## Team
 
-Reef was developed collaboratively during the Final Challenge.
+Reef was developed during the Final Challenge by a multidisciplinary team, bringing together software development, design and product strategy.
 
-Each team member contributed their own expertise while
-participating in collective discussions and product decisions.
+Throughout the project, collaboration, active listening and shared decision-making played an essential role in shaping the final product.
 
-<!-- Add team members, responsibilities and LinkedIn profiles. -->
+| Team Member | Role | GitHub | LinkedIn |
+|---|---|---|---|
+| João Pedro Pioltini de Oliveira | Developer | [@JoaoPioltini](https://github.com/JoaoPioltini) | [LinkedIn](https://www.linkedin.com/in/joaopioltini/) |
+| Gabriel Santos Gonçalves | Designer | [@gsgonca](https://github.com/gsgonca) | [LinkedIn](https://www.linkedin.com/in/gabriel-s-gon%C3%A7alves/) |
+| André Contarelli Lima | Developer | [@AndreContarelli](https://github.com/AndreContarelli) | [LinkedIn](https://www.linkedin.com/in/andrecontarelli/) |
+| Thomas Pinheiro Grandi | Developer | [@ThomasPGR](https://github.com/ThomasPGR) | [LinkedIn](https://www.linkedin.com/in/thomas-pinheiro-grandin-704bb6297/) |
+| Francisco Losada Totaro | Developer | [@LosadaT](https://github.com/LosadaT) | [LinkedIn](https://www.linkedin.com/in/francisco-losada-totaro/) |
+
+---
+
+## Download
+
+Reef: Reference Library is available on the App Store.
+
+Explore a new way to capture, organize and rediscover your creative references.
+
+<div align="center">
+
+<a href="https://apps.apple.com/br/app/reef-reference-library/id6800039120">
+  <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="180" alt="Download Reef on the App Store">
+</a>
+
+[View Reef on the App Store](https://apps.apple.com/br/app/reef-reference-library/id6800039120)
+
+</div>
+
+---
 
 ## Project Status
 
-The current development cycle has been completed.
+The Final Challenge development cycle has been completed, marking an important milestone in Reef's journey from concept to a published application.
 
-This repository serves as a public showcase of the product,
-its development process, architectural decisions and
-engineering challenges.
+This repository serves as a public showcase of the product, documenting its development process, software architecture, engineering decisions and lessons learned.
+
+Beyond the final application, Reef represents the collaborative effort of transforming an idea into a real product.
 
 ---
 
 <div align="center">
 
-  **Reef — A space for creative inspiration.**
+**Reef — Your references. Your inspiration. Your creative space.**
 
-  Designed and built with care.
+Made with care by the Reef Team.
 
 </div>
