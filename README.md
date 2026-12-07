@@ -64,21 +64,32 @@ to capture, organize and rediscover.
 - **Native Experience** — Built with Swift and SwiftUI
   to integrate naturally with the Apple ecosystem.
 
-## Product Experience
 
-<!-- Add real product screenshots and demonstrations here. -->
+## Product Experience
 
 ### Capture
 
-<img src="assets/demos/capture.gif" width="100%">
+Effortlessly capture creative references without interrupting your workflow.
+
+<img width="100%" alt="Capture references" src="https://github.com/user-attachments/assets/8b3c3613-1b66-4866-b611-4604f821e4e9" />
 
 ### Organize
 
-<img src="assets/demos/organize.gif" width="100%">
+Build your personal creative library using tags, notes and collections.
+
+<img width="100%" alt="Organize references" src="https://github.com/user-attachments/assets/170b08b0-24ec-4d26-943e-3607824b8eea" />
 
 ### Rediscover
 
-<img src="assets/demos/discover.gif" width="100%">
+Find previously saved references whenever inspiration strikes.
+
+<img width="100%" alt="Rediscover references" src="https://github.com/user-attachments/assets/c83efc98-eb61-4e13-b142-dd7314917190" />
+
+### Creative Workflow
+
+Bring your references into other applications through native drag-and-drop interactions.
+
+<!-- Insert workflow.gif here -->
 
 ## Architecture
 
