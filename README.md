@@ -1,7 +1,7 @@
 
 <div align="center">
 
-  <img src="assets/branding/reef-logo.png" width="120" alt="Reef Logo">
+  <img src="https://github.com/user-attachments/assets/6e85c0b4-7f56-4b1f-bbd7-9cdad8a27ab0" width="120" alt="Reef Logo" />
 
   # Reef
 
