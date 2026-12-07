@@ -77,7 +77,7 @@ Effortlessly capture creative references without interrupting your workflow.
 
 Build your personal creative library using tags, notes and collections.
 
-<img width="100%" alt="Organize references" src="https://github.com/user-attachments/assets/170b08b0-24ec-4d26-943e-3607824b8eea" />
+<img width="1200" alt="organize references" src="https://github.com/user-attachments/assets/15458d37-9331-4858-a8aa-c7504fd77878" />
 
 ### Rediscover
 
