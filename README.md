@@ -89,7 +89,7 @@ Find previously saved references whenever inspiration strikes.
 
 Bring your references into other applications through native drag-and-drop interactions.
 
-<!-- Insert workflow.gif here -->
+<img width="960" alt="workflow" src="https://github.com/user-attachments/assets/93d2a965-4be4-4ad9-b68b-2692ba89fe56" />
 
 ## Architecture
 
