@@ -12,19 +12,21 @@
 
   ![Swift](https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white)
   ![SwiftUI](https://img.shields.io/badge/SwiftUI-007AFF?logo=swift&logoColor=white)
+  ![AppKit](https://img.shields.io/badge/AppKit-147EFB?logo=apple&logoColor=white)
   ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white)
   ![iOS](https://img.shields.io/badge/iOS-000000?logo=apple&logoColor=white)
+  ![SwiftData](https://img.shields.io/badge/SwiftData-F05138?logo=swift&logoColor=white)
   ![CloudKit](https://img.shields.io/badge/CloudKit-147EFB?logo=icloud&logoColor=white)
+  ![Core ML](https://img.shields.io/badge/Core_ML-000000?logo=apple&logoColor=white)
 
   [About](#about) •
   [Features](#features) •
-  [Architecture](#architecture) •
-  [Engineering](#engineering) •
+  [Experience](#product-experience) •
+  [Technology](#technology-stack) •
+  [Documentation](#documentation) •
   [Team](#team)
 
-<img width="1288" height="837" alt="Captura de Tela 2026-12-07 às 14 42 35" src="https://github.com/user-attachments/assets/42c8f9bc-7265-4e36-830e-4778f38b8555" />
-
-
+  <img width="100%" alt="Reef Overview" src="https://github.com/user-attachments/assets/42c8f9bc-7265-4e36-830e-4778f38b8555" />
 
 </div>
 
@@ -44,26 +46,39 @@ More than a reference manager, Reef explores how technology
 can support the creative process, making inspiration easier
 to capture, organize and rediscover.
 
+Developed during the Final Challenge at the **Apple Developer Academy | Mackenzie**.
+
+## Project Highlights
+
+<div align="center">
+
+| User Research | Usability Testing | Mac App Store Utilities | Mac App Store Paid Apps |
+|:---:|:---:|:---:|:---:|
+| **15 interviews** | **12 high-fidelity tests** | **#2** | **#4** |
+
+</div>
+
+The App Store rankings were achieved during the initial release period, before the execution of a structured marketing campaign.
+
 ## Features
 
 - **Reference Management** — Collect and organize images,
-  links, documents and other creative references.
+  links, videos, documents and other creative references.
 
 - **Personal Organization** — Structure your library
   using folders, tags and metadata.
 
 - **Intelligent Discovery** — Explore AI-powered embeddings,
-  semantic search and tag suggestions.
+  semantic search and intelligent tag suggestions.
 
 - **Drag and Drop** — Integrate references into existing
   creative workflows through native system interactions.
 
-- **Cross-Device Synchronization** — Keep references
+- **Cross-Device Synchronization** — Keep reference data
   synchronized across Apple devices using CloudKit.
 
-- **Native Experience** — Built with Swift and SwiftUI
+- **Native Experience** — Built with Swift, SwiftUI and AppKit
   to integrate naturally with the Apple ecosystem.
-
 
 ## Product Experience
 
@@ -71,13 +86,13 @@ to capture, organize and rediscover.
 
 Effortlessly capture creative references without interrupting your workflow.
 
-<img width="1000" alt="capture references" src="https://github.com/user-attachments/assets/8f392bd1-ac44-4f93-b7f0-46c57962bc5c" />
+<img width="100%" alt="Capture references" src="https://github.com/user-attachments/assets/8f392bd1-ac44-4f93-b7f0-46c57962bc5c" />
 
 ### Organize
 
 Build your personal creative library using tags, notes and collections.
 
-<img width="1200" alt="organize references" src="https://github.com/user-attachments/assets/15458d37-9331-4858-a8aa-c7504fd77878" />
+<img width="100%" alt="Organize references" src="https://github.com/user-attachments/assets/15458d37-9331-4858-a8aa-c7504fd77878" />
 
 ### Rediscover
 
@@ -89,7 +104,7 @@ Find previously saved references whenever inspiration strikes.
 
 Bring your references into other applications through native drag-and-drop interactions.
 
-<img width="960" alt="workflow" src="https://github.com/user-attachments/assets/93d2a965-4be4-4ad9-b68b-2692ba89fe56" />
+<img width="100%" alt="Creative workflow" src="https://github.com/user-attachments/assets/93d2a965-4be4-4ad9-b68b-2692ba89fe56" />
 
 ## Architecture
 
@@ -108,26 +123,67 @@ continuous evolution of the application.
 
 - Separation of concerns
 - Protocol-oriented abstractions
+- Dependency injection
 - Modular responsibilities
-- Centralized data access
+- Repository-based data access
 - Testability and maintainability
 - Extensible data models
 
-<!-- Add the actual architecture diagram here. -->
-
-[Explore the software architecture](docs/ARCHITECTURE.md)
+**[Explore the software architecture →](./docs/ARCHITECTURE.md)**
 
 ## Technology Stack
+
+### Application Development
 
 | Technology | Purpose |
 |---|---|
 | Swift | Core programming language |
-| SwiftUI | Native user interface |
-| SwiftData | Data persistence |
-| CloudKit | Cross-device synchronization |
+| SwiftUI | Declarative user interface |
+| AppKit | Native macOS interactions, floating panels and drag-and-drop |
+| UIKit | Native iOS integrations |
+| Swift Concurrency | Asynchronous operations and actor isolation |
+
+### Data and Storage
+
+| Technology | Purpose |
+|---|---|
+| SwiftData | Structured data persistence |
+| CloudKit | Cross-device data synchronization |
+| FileManager | Local file storage and management |
+| Security-Scoped Bookmarks | Authorized access to external documents |
+| App Groups | Shared persistence between iOS targets |
+
+### Artificial Intelligence
+
+| Technology | Purpose |
+|---|---|
+| Core ML | On-device machine learning inference |
+| Vision | Optical character recognition |
+| SigLIP 2 | Image and text embeddings |
+| Foundation Models | Intelligent keyword generation on supported systems |
+| BM25 | Lexical search ranking |
+| Reciprocal Rank Fusion | Hybrid search ranking |
+
+### Engineering and Analytics
+
+| Technology | Purpose |
+|---|---|
+| Git | Version control |
 | GitHub Actions | Continuous integration |
 | XCTest | Automated testing |
-| AI Embeddings | Intelligent reference discovery |
+| Swift Testing | Automated testing |
+| SwiftLint | Code quality and conventions |
+| SwiftFormat | Code formatting |
+| Firebase Analytics | Product usage analytics |
+| Firebase Crashlytics | Crash reporting and stability monitoring |
+| TestFlight | Beta distribution and product validation |
+
+### Design and Product
+
+| Tool | Purpose |
+|---|---|
+| Figma | Interface design and interactive prototyping |
+| Kanban | Backlog management and task prioritization |
 
 ## Engineering
 
@@ -137,25 +193,22 @@ individual features.
 
 Throughout development, the team faced technical challenges
 involving data persistence, file management, native system
-integration and application architecture.
+integration, artificial intelligence and application architecture.
 
 ### Engineering Challenges
 
-- External file access within the macOS sandbox
-- Security-scoped bookmarks
+- Memory and storage optimization
+- External file access within the macOS Sandbox
+- Security-Scoped Bookmarks
 - Native drag-and-drop interactions
 - Data model evolution and schema migrations
 - Local persistence and cloud synchronization
+- On-device semantic search
+- Heterogeneous web content import
+- Data integrity and fault recovery
 - Regression prevention and automated testing
 
-### Technical Documentation
-
-| Document | Description |
-|---|---|
-| [Architecture](docs/ARCHITECTURE.md) | Software structure and architectural principles |
-| [Engineering](docs/ENGINEERING.md) | Development practices and technical challenges |
-| [Architecture Decisions](docs/DECISIONS.md) | Technical decisions and trade-offs |
-| [Lessons Learned](docs/LESSONS_LEARNED.md) | Retrospective and improvement opportunities |
+**[Explore the engineering challenges →](./docs/ENGINEERING.md)**
 
 ## Beyond the Code
 
@@ -165,21 +218,46 @@ The development process considered user needs, market
 opportunities, product positioning, design and business
 strategy alongside technical implementation.
 
+The team followed an iterative, research-driven process,
+combining qualitative interviews, market analysis,
+prototyping, usability testing and product analytics.
+
+### Product Development
+
 - Product discovery
-- Market research
-- User experience
-- Software engineering
-- Business strategy
+- User interviews and persona development
+- Competitive analysis
+- SWOT analysis
+- Blue Ocean Strategy
+- Iterative design and prototyping
+- Usability testing
+- MVP definition and prioritization
+- Business model and pricing strategy
+- Product analytics
 - Marketing planning
 
-[Explore the product strategy](docs/PRODUCT.md)
+**[Explore the product development journey →](./docs/PRODUCT.md)**
 
+## Documentation
+
+This repository documents the technical and product
+development journey behind Reef.
+
+| Document | Description |
+|---|---|
+| [Software Architecture](./docs/ARCHITECTURE.md) | System architecture, design patterns, persistence and architectural principles |
+| [Engineering Challenges](./docs/ENGINEERING.md) | Technical challenges, implemented solutions and engineering trade-offs |
+| [Product Development](./docs/PRODUCT.md) | Product discovery, market research, design, business strategy and launch |
 
 ## Team
 
-Reef was developed during the Final Challenge by a multidisciplinary team, bringing together software development, design and product strategy.
+Reef was developed during the Final Challenge at the
+Apple Developer Academy | Mackenzie by a multidisciplinary team,
+bringing together software development, design and product strategy.
 
-Throughout the project, collaboration, active listening and shared decision-making played an essential role in shaping the final product.
+Throughout the project, collaboration, active listening
+and shared decision-making played an essential role
+in shaping the final product.
 
 | Team Member | Role | GitHub | LinkedIn |
 |---|---|---|---|
@@ -195,7 +273,8 @@ Throughout the project, collaboration, active listening and shared decision-maki
 
 Reef: Reference Library is available on the App Store.
 
-Explore a new way to capture, organize and rediscover your creative references.
+Explore a new way to capture, organize and rediscover
+your creative references.
 
 <div align="center">
 
@@ -211,11 +290,17 @@ Explore a new way to capture, organize and rediscover your creative references.
 
 ## Project Status
 
-The Final Challenge development cycle has been completed, marking an important milestone in Reef's journey from concept to a published application.
+The Final Challenge development cycle has been completed,
+marking an important milestone in Reef's journey from
+concept to a published application.
 
-This repository serves as a public showcase of the product, documenting its development process, software architecture, engineering decisions and lessons learned.
+This repository serves as a public showcase of the product,
+documenting its development process, software architecture,
+engineering challenges and product strategy.
 
-Beyond the final application, Reef represents the collaborative effort of transforming an idea into a real product.
+Beyond the final application, Reef represents the
+collaborative effort of transforming an identified problem
+into a real product.
 
 ---
 
