@@ -22,7 +22,7 @@
   [Engineering](#engineering) •
   [Team](#team)
 
-  <img width="1512" height="948" alt="Captura de Tela 2026-11-27 às 01 06 23" src="https://github.com/user-    attachments/assets/47038a06-5b61-492a-889e-e1f5279fb0de" />
+<img width="100%" alt="Reef Overview" src="https://github.com/user-attachments/assets/47038a06-5b61-492a-889e-e1f5279fb0de" />
 
 </div>
 
