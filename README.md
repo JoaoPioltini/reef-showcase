@@ -46,6 +46,8 @@ More than a reference manager, Reef explores how technology
 can support the creative process, making inspiration easier
 to capture, organize and rediscover.
 
+Reef is available for at the macOS and iOS App Store.
+
 Developed during the Final Challenge at the **Apple Developer Academy | Mackenzie**.
 
 ## Project Highlights
