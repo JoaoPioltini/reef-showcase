@@ -71,7 +71,7 @@ to capture, organize and rediscover.
 
 Effortlessly capture creative references without interrupting your workflow.
 
-<img width="100%" alt="Capture references" src="https://github.com/user-attachments/assets/8b3c3613-1b66-4866-b611-4604f821e4e9" />
+<img width="1000" alt="capture references" src="https://github.com/user-attachments/assets/8f392bd1-ac44-4f93-b7f0-46c57962bc5c" />
 
 ### Organize
 
